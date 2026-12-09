@@ -83,12 +83,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Cia de Rodeio Paulo Miranda" },
       { name: "description", content: "Cia de Rodeio Paulo Miranda — 30 anos de arena" },
-      { name: "author", content: "Lovable" },
       { property: "og:title", content: "Cia de Rodeio Paulo Miranda" },
       { property: "og:description", content: "Cia de Rodeio Paulo Miranda — 30 anos de arena" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
