@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Landing page
+- The home page renders the user's original landing HTML (src/landing/body.html + landing.css) verbatim; edit those files for content. Why: keeps the user's hand-built design intact.
+- The scroll hero scrubs 120 WebP frames in public/hero-frames drawn to a canvas (src/landing/hero-script.ts). Why: frame images scrub smoothly in every browser, unlike seeking a <video>.
