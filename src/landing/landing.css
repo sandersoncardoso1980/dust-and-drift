@@ -204,7 +204,7 @@
       footer{border-top:1px solid var(--line);padding:2rem 0 calc(2rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
       .footer-in{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--ink-dim);font-size:.86rem;line-height:1.6}
       footer a{color:var(--gold-2);text-decoration:none}
-    .brand-logo{width:52px;height:52px;flex:0 0 52px;border-radius:12px;object-fit:cover;border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.5)}
+    .brand-logo{width:52px;height:52px;flex:0 0 52px;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
 h1,h2,h3{font-weight:400 !important;letter-spacing:.02em;line-height:1}
 .hero-phase h1,.hero-phase h2,.contact-box h2{background:linear-gradient(180deg,#fff1c2 0%,var(--gold-2) 40%,var(--gold) 65%,#a8641a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(0,0,0,.8))}
 .hero-phase h1,.hero-phase h2{text-shadow:none}
@@ -219,13 +219,8 @@ h1,h2,h3{font-weight:400 !important;letter-spacing:.02em;line-height:1}
   animation:heroBrandIn 1s ease .25s both;
 }
 .hero-brand-logo{
-  width:clamp(88px,11.5vw,132px);height:auto;border-radius:20px;
-  border:2px solid rgba(255,201,94,.8);
-  background:#7d1414;
-  box-shadow:
-    0 0 0 5px rgba(12,6,3,.55),
-    0 16px 40px rgba(0,0,0,.7),
-    0 0 70px rgba(240,168,50,.42);
+  width:clamp(104px,13vw,152px);height:auto;
+  filter:drop-shadow(0 10px 24px rgba(0,0,0,.7)) drop-shadow(0 0 28px rgba(240,168,50,.4));
 }
 .hero-brand-rule{
   width:clamp(78px,10vw,140px);height:2px;
@@ -238,7 +233,7 @@ h1,h2,h3{font-weight:400 !important;letter-spacing:.02em;line-height:1}
 }
 @media (max-width:560px){
   .hero-brand{top:5.6rem;gap:.6rem}
-  .hero-brand-logo{width:clamp(84px,22vw,104px);border-radius:16px}
+  .hero-brand-logo{width:clamp(96px,26vw,120px)}
 }
 @media (prefers-reduced-motion: reduce){
   .hero-brand{animation:none}
