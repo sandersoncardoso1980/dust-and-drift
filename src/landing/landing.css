@@ -27,7 +27,7 @@
       img{max-width:100%;display:block}
       a{color:inherit}
       .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-      h1,h2,h3{font-family:"Saira Condensed","Archivo",sans-serif;text-transform:uppercase;line-height:.95;margin:0;letter-spacing:.01em}
+      h1,h2,h3{font-family:"Russo One","Archivo",sans-serif;text-transform:uppercase;line-height:.95;margin:0;letter-spacing:.01em}
       .display{font-weight:800}
       .gold{color:var(--gold)}
       .btn{
@@ -54,10 +54,10 @@
       .brand-mark{
         width:42px;height:42px;flex:0 0 42px;border-radius:50%;
         border:2px solid var(--gold);display:grid;place-items:center;
-        font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:1.05rem;color:var(--gold);
+        font-family:"Russo One",sans-serif;font-weight:800;font-size:1.05rem;color:var(--gold);
         background:rgba(0,0,0,.35);
       }
-      .brand-name{font-family:"Saira Condensed",sans-serif;font-weight:700;font-size:1.12rem;letter-spacing:.04em;text-transform:uppercase;line-height:1}
+      .brand-name{font-family:"Russo One",sans-serif;font-weight:700;font-size:1.12rem;letter-spacing:.04em;text-transform:uppercase;line-height:1}
       .brand-sub{font-size:.68rem;color:var(--ink-dim);letter-spacing:.14em;text-transform:uppercase;margin-top:.2rem}
       header .btn{padding:.6rem 1.1rem;font-size:.9rem}
       @media (max-width:560px){
@@ -129,7 +129,7 @@
       .stats{background:var(--bg-2);border-block:1px solid var(--line)}
       .stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
       .stat{text-align:center}
-      .stat b{display:block;font-family:"Saira Condensed",sans-serif;font-size:clamp(1.9rem,5vw,2.7rem);font-weight:800;color:var(--gold);line-height:1}
+      .stat b{display:block;font-family:"Russo One",sans-serif;font-size:clamp(1.9rem,5vw,2.7rem);font-weight:800;color:var(--gold);line-height:1}
       .stat span{display:block;margin-top:.35rem;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-dim)}
       @media (max-width:640px){.stats-in{grid-template-columns:repeat(2,1fr);gap:1.4rem 1rem}}
 
@@ -149,7 +149,7 @@
       .award .medal{
         flex:0 0 46px;width:46px;height:46px;border-radius:50%;
         background:radial-gradient(circle at 35% 30%,var(--gold-2),var(--gold) 60%,#a86e12);
-        display:grid;place-items:center;color:#3a2403;font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:1.15rem;
+        display:grid;place-items:center;color:#3a2403;font-family:"Russo One",sans-serif;font-weight:800;font-size:1.15rem;
       }
       .award p{margin:0;line-height:1.6;color:var(--ink-dim);font-size:.97rem}
       .award p b{color:var(--ink)}
@@ -174,11 +174,11 @@
       .ranking-head span{font-size:.8rem;color:var(--ink-dim);letter-spacing:.08em;text-transform:uppercase}
       .rank-row{display:flex;align-items:center;gap:1rem;padding:1rem 1.3rem;border-top:1px solid var(--line)}
       .rank-row:nth-child(even){background:rgba(255,255,255,.02)}
-      .rank-pos{font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:1.5rem;color:var(--gold);width:2rem;text-align:center;flex:0 0 2rem}
+      .rank-pos{font-family:"Russo One",sans-serif;font-weight:800;font-size:1.5rem;color:var(--gold);width:2rem;text-align:center;flex:0 0 2rem}
       .rank-name{flex:1;min-width:0}
       .rank-name b{display:block;font-size:1rem}
       .rank-name span{font-size:.85rem;color:var(--ink-dim)}
-      .rank-val{font-family:"Saira Condensed",sans-serif;font-weight:700;font-size:1.2rem;color:var(--gold-2);white-space:nowrap}
+      .rank-val{font-family:"Russo One",sans-serif;font-weight:700;font-size:1.2rem;color:var(--gold-2);white-space:nowrap}
 
       /* events */
       .events{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:2.4rem}
@@ -204,4 +204,8 @@
       footer{border-top:1px solid var(--line);padding:2rem 0 calc(2rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
       .footer-in{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--ink-dim);font-size:.86rem;line-height:1.6}
       footer a{color:var(--gold-2);text-decoration:none}
-    
+    .brand-logo{width:52px;height:51px;flex:0 0 52px;border-radius:12px;object-fit:cover;border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.5)}
+h1,h2,h3{font-weight:400 !important;letter-spacing:.02em;line-height:1}
+.hero-phase h1,.hero-phase h2,.contact-box h2{background:linear-gradient(180deg,#fff1c2 0%,var(--gold-2) 40%,var(--gold) 65%,#a8641a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(0,0,0,.8))}
+.hero-phase h1,.hero-phase h2{text-shadow:none}
+.brand-name{font-weight:400}
